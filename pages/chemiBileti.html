@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/chemiBileti.css" />
+    <link rel="stylesheet" href="/styles/style.css" />
+    <title>ჩემი ბილეთები</title>
+  </head>
+  <body>
+    <nav class="mobileNav" id="mobileNavId">
+      <ul>
+        <li><a href="../index.html">მთავარი</a></li>
+        <li><a href="./chemiBileti.html">ჩემი ბილეთები</a></li>
+        <li><a href="./logIn.html">Log In</a></li>
+      </ul>
+    </nav>
+
+    <div class="page-container">
+      <header>
+        <div class="logo">
+          <img src="../fotoo/superGileti logo.png" alt="logo" />
+        </div>
+        <nav class="navBar" id="navMenu">
+          <ul>
+            <li><a href="../index.html">მთავარი</a></li>
+            <li>
+              <a href="./chemiBileti.html" class="active">ჩემი ბილეთები</a>
+            </li>
+            <li><a href="./logIn.html">Log In</a></li>
+          </ul>
+        </nav>
+        <button id="burgerBtn" class="burgerBtn"></button>
+      </header>
+
+      <main>
+        <div class="cb-hero">
+          <h1 class="page-title">ჩემი ბილეთები</h1>
+          <p class="page-subtitle">თქვენი ყველა დაჯავშნული ბილეთი</p>
+        </div>
+
+        <div class="tickets-container" id="ticketsContainer">
+          <div class="loading">ბილეთები იტვირთება...</div>
+        </div>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="/jss/chemiBiletebi.js"></script>
+    <script>
+      const burgerBtn = document.querySelector("#burgerBtn");
+      const mobileNav = document.querySelector("#mobileNavId");
+      burgerBtn.addEventListener("click", () => {
+        mobileNav.classList.toggle("activeMenu");
+        burgerBtn.classList.toggle("activeBurger");
+      });
+    </script>
+  </body>
+</html>

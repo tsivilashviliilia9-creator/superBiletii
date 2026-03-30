@@ -1,0 +1,80 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(#74b9ff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+header {
+  padding: 1rem 2rem;
+  max-width: 90rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.logo img {
+  height: 12rem;
+}
+
+nav ul li a {
+  color: #ff6d00;
+}
+
+nav ul li:last-child a {
+  color: #333;
+}
+
+.logInMain {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logIn {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+}
+
+.naweriLogIn {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.logInSerchi1,
+.logInSerchi2 {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.logInbtn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #ff6d00;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.registrationbtn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #0984e3;
+  border-radius: 10px;
+}
+
+.registrationbtn a {
+  color: white;
+  text-decoration: none;
+}

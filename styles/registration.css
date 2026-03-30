@@ -1,0 +1,73 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #74b9ff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+header {
+  padding: 1rem 2rem;
+  max-width: 90rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.logo img {
+  height: 12rem;
+}
+
+nav ul li a {
+  color: #ff6d00;
+}
+
+nav ul li:last-child a {
+  color: #333;
+}
+
+.registrationMain {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#regForm {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 350px;
+}
+
+.registrationSatauri {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#regForm input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+#regReset {
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#regSubmit {
+  background: #ff6d00;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}

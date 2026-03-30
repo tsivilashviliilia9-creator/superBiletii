@@ -1,0 +1,522 @@
+/* მატარებლები */
+
+#trainsDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+#trainsDiv > div {
+  background-color: #1a2f5e;
+  border-radius: 1.2rem;
+  padding: 1.6rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #2f4fa3;
+}
+
+/* მარცხენა ნაწილი */
+.trainLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.trainLeft h2 {
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.trainLeft p {
+  font-size: 1.3rem;
+  color: #aab4d6;
+}
+
+/* მატარებლის ნომერი */
+#trainsDiv > div button {
+  background-color: #2563c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 0.8rem;
+  padding: 1rem 2.2rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* კლასები */
+
+#vagonsClassDiv {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  padding: 2rem;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.vagonCard {
+  background-color: #2563b0;
+  border-radius: 1.2rem;
+  padding: 1.6rem 2.8rem;
+  color: #ffffff;
+  border: 2px solid #2f4fa3;
+  font-size: 1.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 160px;
+  text-align: center;
+}
+
+/* ადგილები */
+
+#seatsDiv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2rem;
+  max-width: 50rem;
+  margin: 0 auto;
+}
+
+/* თითო ადგილი */
+#seatsDiv label {
+  width: calc(25% - 1rem);
+  background-color: #1a2f5e;
+  border-radius: 0.8rem;
+  padding: 1rem;
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+/* შუა გასასვლელი (2+2 layout) */
+#seatsDiv label:nth-child(4n-1) {
+  margin-left: 2rem;
+}
+
+#seatsDiv label:hover {
+  border-color: #4a90d9;
+}
+
+/* მონიშნული ადგილი */
+#seatsDiv input[type="checkbox"]:checked + label {
+  background-color: #2563c7;
+  border-color: #4a90d9;
+}
+
+/* დაკავებული ადგილი */
+#seatsDiv label.isOccupied {
+  background-color: #0d1a35;
+  color: #555f7a;
+  cursor: not-allowed;
+}
+
+/* დაჯავშნის ღილაკი */
+
+.bookBtnWrapper {
+  display: none;
+  justify-content: center;
+  padding: 2rem;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.bookBtn {
+  padding: 1.4rem 5rem;
+  background-color: #2563c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 1rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pageTitle {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-top: 4rem;
+  color: #1a1a2e;
+}
+
+.pageSubtitle {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-top: 1rem;
+  color: #555;
+}
+
+/* მატარებლის ბარათი */
+.trainCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: white;
+  border-radius: 1.4rem;
+  padding: 2rem 2.4rem;
+  margin-bottom: 1.4rem;
+  border: 1px solid #e0e7ef;
+  /* transition:
+    box-shadow 0.2s,
+    transform 0.2s; */
+}
+
+.trainCard:hover {
+  transform: translateY(-2px);
+}
+
+.trainCard-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trainCard-route {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.trainCard-city {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a2f5e;
+}
+
+.trainCard-arrow {
+  font-size: 1.6rem;
+  color: #2196f3;
+  font-weight: 700;
+}
+
+.trainCard-name {
+  font-size: 1.3rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.trainCard-day {
+  font-size: 1.2rem;
+  color: #2196f3;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.6rem;
+  display: inline-block;
+  margin-top: 0.2rem;
+}
+
+.trainCard-times {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.trainCard-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.time-label {
+  font-size: 1.1rem;
+  color: #999;
+  font-weight: 500;
+}
+
+.time-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #b3b3b3;
+}
+
+.trainCard-icon {
+  font-size: 2.2rem;
+}
+
+.trainCard-btn {
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  padding: 1.1rem 2rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.trainCard-btn:hover {
+  background: #1769c0;
+  transform: scale(1.04);
+}
+
+@media (max-width: 600px) {
+  .trainCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .trainCard-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* არჩეული მატარებლის ინფო ბანერი */
+.selectedTrainInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  background-color: #2563b0;
+  color: white;
+  border-radius: 1.4rem;
+  padding: 1.8rem 2.4rem;
+  margin-bottom: 2rem;
+}
+
+.sti-route {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.sti-city {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.sti-arrow {
+  font-size: 1.8rem;
+  opacity: 0.7;
+}
+
+.sti-details-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.sti-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  padding: 0.8rem 1.4rem;
+  flex: 1 1 auto;
+  min-width: 10rem;
+}
+
+.sti-label {
+  font-size: 1rem;
+  opacity: 0.7;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.sti-val {
+  font-size: 1.5rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ჯავშნის ფორმა */
+.booking-form {
+  max-width: 60rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.booking-form-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a2f5e;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #e0e7ef;
+}
+
+.contact-fields {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.booking-input {
+  flex: 1 1 20rem;
+  padding: 1.1rem 1.4rem;
+  border: 1.5px solid #d0d9e8;
+  border-radius: 0.9rem;
+  font-size: 1.4rem;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  background: #f8fafc;
+  outline: none;
+}
+
+.booking-input:focus {
+  border-color: #2196f3;
+  background: white;
+}
+
+.person-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: #f0f5ff;
+  border-radius: 1.2rem;
+  padding: 1.6rem;
+  border: 1px solid #d0ddf5;
+}
+
+.person-title {
+  width: 100%;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a2f5e;
+  margin-bottom: 0.4rem;
+}
+
+.person-block .booking-input {
+  flex: 1 1 16rem;
+}
+
+/* შედეგის ეკრანი */
+.booking-result {
+  max-width: 55rem;
+  margin: 3rem auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 2rem;
+}
+
+.booking-success-icon {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  background: #2196f3;
+  color: white;
+  font-size: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.booking-success-icon.confirmed {
+  background: #22c55e;
+}
+
+.booking-result-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1a2f5e;
+}
+
+.booking-result-id {
+  font-size: 1.3rem;
+  color: #555;
+  background: #f0f5ff;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.8rem;
+  word-break: break-all;
+}
+
+.booking-result-sub {
+  font-size: 1.4rem;
+  color: #666;
+}
+
+.booking-actions {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 0.8rem;
+}
+
+.cancel-booking-btn {
+  padding: 1.1rem 2.4rem;
+  background: #e05c7a;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cancel-booking-btn:hover {
+  background: #c0405d;
+}
+
+.confirm-booking-btn {
+  padding: 1.1rem 2.4rem;
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.confirm-booking-btn:hover {
+  background: #16a34a;
+}
+
+.confirm-details {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: #f0f5ff;
+  border-radius: 1.2rem;
+  padding: 1.6rem 2rem;
+  text-align: left;
+}
+
+.confirm-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  color: #444;
+  border-bottom: 1px solid #dce6f5;
+  padding-bottom: 0.6rem;
+}
+
+.confirm-row:last-child {
+  border-bottom: none;
+}

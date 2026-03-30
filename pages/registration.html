@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/registration.css" />
+    <title>registration</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="../fotoo/superGileti logo.png" alt="logo" />
+      </div>
+      <nav class="navBar" id="navMenu">
+        <ul>
+          <li><a href="../index.html">მთავარი</a></li>
+          <li><a href="./chemiBileti.html">ჩემი ბილეთები</a></li>
+          <li><a href="./logIn.html">Log In</a></li>
+        </ul>
+      </nav>
+      <button id="burgerBtn" class="burgerBtn"></button>
+    </header>
+
+    <nav class="mobileNav" id="mobileNavId">
+      <ul>
+        <li><a href="../index.html">მთავარი</a></li>
+        <li><a href="./chemiBileti.html">ჩემი ბილეთები</a></li>
+        <li><a href="./logIn.html">Log In</a></li>
+      </ul>
+    </nav>
+
+    <main class="registrationMain">
+      <form class="flex-column" id="regForm">
+        <h1 class="registrationSatauri">registration</h1>
+        <input type="text" id="regFirstname" placeholder="Firstname" required />
+        <input type="text" id="regLastname" placeholder="Lastname" required />
+        <input type="email" id="regEmail" placeholder="Email" required />
+        <input
+          type="password"
+          id="regPassword"
+          placeholder="Password"
+          required
+        />
+        <input
+          type="number"
+          id="regNumber"
+          placeholder="Phone Number"
+          required
+        />
+        <button type="reset" id="regReset">Reset</button>
+        <button type="submit" id="regSubmit">Register</button>
+      </form>
+    </main>
+
+    <script src="../jss/registration.js"></script>
+    <script>
+      const burgerBtn = document.querySelector("#burgerBtn");
+      const mobileNav = document.querySelector("#mobileNavId");
+      burgerBtn.addEventListener("click", () => {
+        mobileNav.classList.toggle("activeMenu");
+        burgerBtn.classList.toggle("activeBurger");
+      });
+    </script>
+  </body>
+</html>

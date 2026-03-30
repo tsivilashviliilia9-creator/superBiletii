@@ -1,0 +1,152 @@
+<!-- https://railway.stepprojects.ge/swagger/index.html  -->
+<!-- https://railway.stepprojects.ge/ -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- css -->
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/biletisZebna.css">
+
+
+    <!-- ფონტები -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>SuperBilets</title>
+</head>
+<body>
+
+    <div style="background-image: url('../fotoo/matarebeliSaatiKalendari.png');"> <!-- ბექგრაუნდი ესე? -->
+
+    <div class="backgraundImiges">
+
+        <img src="../fotoo/beckgraund.png" alt="ukana foni" class="bckground">
+
+        <div class="mtavari">
+            <header>
+                <div class="logo"><img src="../fotoo/superGileti logo.png" alt="logo"></div>
+
+                <nav class="navBar" id="navMenu">
+                    <ul>
+                        <li><a href="index.html">მთავარი</a></li>
+                        <li><a href="../pages/chemiBileti.html">ჩემი ბილეტები</a></li>
+                        <li><a href="../pages/logIn.html">log in</a></li>
+                    </ul>
+                </nav>
+
+                <button id="burgerBtn" class="burgerBtn"></button>
+            </header>
+
+            <!-- ტელეფონის nav -->
+            <nav class="mobileNav" id="mobileNavId">
+                <ul>
+                    <li><a href="index.html">მთავარი</a></li>
+                    <li><a href="../pages/chemiBileti.html">ჩემი ბილეთები</a></li>
+                    <li><a href="../pages/logIn.html">log in</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <div class="main1">
+                    <div class="matareblisPoto"><img src="../fotoo/ქურდული მატარებელი.jpg" alt="matarebeli"></div>
+                    <div class="shesavsebiBari">
+                        <div class="shesavsebiBariRigi1">
+
+                            <form>
+                               <select id="fromId"  required>
+                                   <option value="" disabled selected>საიდან</option>
+                               </select>
+
+                               <select id="toId" required>
+                                   <option value="" disabled selected>სად</option>
+                              </select>
+                              </div>
+
+                            <div class="shesavsebiBariRigi2">
+                                <input type="date" placeholder="თარიღი" id="departureDate" required>
+                            </div>
+                          
+                        
+                            <button class="dajavshna" type="submit" id="trainSearchBtn">ბილეთის ძებნა</button>
+
+                      </form>
+
+                    </div>
+                </div>
+
+                <div class="main2">
+                    <h1>ჩვენი შემოთავავაზებები</h1>
+
+                    <div class="qalaqebi">
+                        <div class="tbilisi">
+                            <img src="../fotoo/ჩემი სიყვარული.jpg" alt="თბილისი" class="tbilisiPoto">
+                            <div class="tbilisiNawerebi">
+                                <div class="tbilisiNawerebiMarcxniv">
+                                    <h3 class="tbilisiNaweri">Tbilisi</h3>
+                                    <h2 class="tbilisiRirebuleba">₾X</h2>
+                                </div>
+                                <button class="tbilisiButton">დაჯავშნა</button>
+                            </div>
+                        </div>
+                        <div class="batumi">
+                            <img src="../fotoo/ბათუმი.jpg" alt="ბათუმი" class="batumiPoto">
+                            <div class="batumiNawerebi">
+                                <div class="batumiNawerebiMarcxniv">
+                                    <h3 class="batumiNaweri">Batumi</h3>
+                                    <h2 class="batumiRirebuleba">₾X</h2>
+                                </div>
+                                <button class="batumiButton">დაჯავშნა</button>
+                            </div>
+                        </div>
+                        <div class="foti">
+                            <img src="../fotoo/ფოთი-ლოთი.jpg" alt="foti" class="fotiPoto">
+                            <div class="fotiNawerebi">
+                                <div class="fotiNawerebiMarcxniv">
+                                    <h3 class="fotiNaweri">Foti</h3>
+                                    <h2 class="fotiRirebuleba">₾X</h2>
+                                </div>
+                                <button class="fotiButton">დაჯავშნა</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+
+            <div class="biletebisZebna">
+
+                <h1 id="trainTitle" class="pageTitle" style="display: none;">აირჩიე მატარებელი</h1>
+                <p id="trainDate" class="pageSubtitle" style="display: none;"></p>
+         <div id="trainsDiv" class="trainDiv"></div>
+
+         <h1 id="classTitle" class="pageTitle" style="display:none;">აირჩიე კლასი</h1>
+         <div id="selectedTrainInfo" class="selectedTrainInfo" style="display:none;"></div>
+        <div id="vagonsClassDiv" class="vagonsClassDiv"></div>
+
+        <div id="seatsDiv" class="seatsDiv"></div>
+
+        <div id="bookingFormDiv" style="display:none;"></div>
+
+        <div id="bookBtnWrapper" class="bookBtnWrapper">
+
+            <button class="bookBtn" onclick="bookTickets()">დაჯავშნა</button>
+
+
+            </div>
+
+        </div>
+    </div>
+
+    
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../jss/app.js"></script>
+</body>
+</html>

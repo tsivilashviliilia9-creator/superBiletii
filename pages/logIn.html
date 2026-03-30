@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="/styles/style.css" />
+    <link rel="stylesheet" href="/styles/logIn.css" />
+
+    <title>Log In</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="../fotoo/superGileti logo.png" alt="logo" />
+      </div>
+      <nav class="navBar" id="navMenu">
+        <ul>
+          <li><a href="../index.html">მთავარი</a></li>
+          <li><a href="./chemiBileti.html">ჩემი ბილეთები</a></li>
+          <li><a href="./logIn.html">Log In</a></li>
+        </ul>
+      </nav>
+      <button id="burgerBtn" class="burgerBtn"></button>
+    </header>
+
+    <nav class="mobileNav" id="mobileNavId">
+      <ul>
+        <li><a href="../index.html">მთავარი</a></li>
+        <li><a href="./chemiBileti.html">ჩემი ბილეთები</a></li>
+        <li><a href="./logIn.html">Log In</a></li>
+      </ul>
+    </nav>
+
+    <main class="logInMain">
+      <div class="logIn">
+        <h1 class="naweriLogIn">Log In</h1>
+
+        <input
+          type="email"
+          id="loginEmail"
+          placeholder="enter your email"
+          class="logInSerchi1"
+        />
+
+        <input
+          type="password"
+          id="loginPassword"
+          placeholder="password"
+          class="logInSerchi2"
+        />
+
+        <button class="registrationbtn">
+          <a href="./registration.html">registration</a>
+        </button>
+
+        <button class="logInbtn" id="loginBtn">Log in</button>
+      </div>
+    </main>
+
+    <script src="../jss/app.js"></script>
+    <script src="../jss/registration.js"></script>
+  </body>
+</html>
